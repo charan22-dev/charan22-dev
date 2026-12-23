@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Charan Narayan
 
-<!--
-**charan22-dev/charan22-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a data analyst in Bangalore. I use SQL, Power BI and AI to find where a business is losing money, and I explain the answer in one page.
 
-Here are some ideas to get you started:
+**Open to Data Analyst, Business Analyst and Product Analyst roles**, in Bangalore or remote.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### [Checkout Leak Finder](https://github.com/charan22-dev/checkout-leak)
+[![Checkout Leak Finder](https://raw.githubusercontent.com/charan22-dev/checkout-leak/main/images/cover.png)](https://github.com/charan22-dev/checkout-leak)
+
+Found which buyers a store loses at checkout, and that most of the leak closed in a single week, using 4.3 million GA4 events.
+**BigQuery SQL · dbt · Python · Data Studio** · [Dashboard](https://datastudio.google.com/reporting/4722d74e-02bf-428e-ae82-efe90d63ade2) · [Memo](https://github.com/charan22-dev/checkout-leak/blob/main/memo/checkout_leak_memo.md)
+
+### [Complaint Radar](https://github.com/charan22-dev/complaint-radar)
+[![Complaint Radar](https://raw.githubusercontent.com/charan22-dev/complaint-radar/main/images/cover.png)](https://github.com/charan22-dev/complaint-radar)
+
+AI that sorts credit-card complaints for $0.23 per 1,000 and decides which ones a person must see first.
+**Python · Claude API · LLM evaluation · Streamlit** · [Live app](https://complaint-radar-charan.streamlit.app) · [Business case](https://github.com/charan22-dev/complaint-radar/blob/main/MEMO.md)
+
+## Background
+
+- MIS reporting for 7 client accounts: built 2 Power BI dashboards and automated 5 reports with VBA and reusable templates, saving about 3 hours of report building
+- MBA in Data Science and Business Analytics, University of Mysore (2026–2028)
+- BBA in Finance and Supply Chain Management, Ramaiah Institute of Business Studies (2024)
