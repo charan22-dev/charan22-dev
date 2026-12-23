@@ -20,6 +20,6 @@ AI that sorts credit-card complaints for $0.23 per 1,000 and decides which ones 
 
 ## Background
 
-- MIS reporting for 7 client accounts: built 2 Power BI dashboards and automated 5 reports with VBA and reusable templates, saving about 3 hours of report building
+- MIS reporting for 7 client accounts: built 2 Power BI dashboards and automated 5 recurring reports with VBA and reusable templates, saving 2–3 hours per report
 - MBA in Data Science and Business Analytics, University of Mysore (2026–2028)
 - BBA in Finance and Supply Chain Management, Ramaiah Institute of Business Studies (2024)
