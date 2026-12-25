@@ -18,6 +18,12 @@ Found which buyers a store loses at checkout, and that most of the leak closed i
 AI that sorts credit-card complaints for $0.23 per 1,000 and decides which ones a person must see first.
 **Python · Claude API · LLM evaluation · Streamlit** · [Live app](https://complaint-radar-charan.streamlit.app) · [Business case](https://github.com/charan22-dev/complaint-radar/blob/main/MEMO.md)
 
+### [AI Report Builder](https://github.com/charan22-dev/ai-report-builder)
+[![AI Report Builder](https://raw.githubusercontent.com/charan22-dev/ai-report-builder/main/images/cover.png)](https://github.com/charan22-dev/ai-report-builder)
+
+Turns a messy sales file into a weekly report, and blocks any AI sentence the data can't support.
+**Python · SQL (DuckDB) · Claude API · Streamlit** · [Live app](https://ai-report-builder-charan.streamlit.app)
+
 ## Background
 
 - MIS reporting for 7 client accounts: built 2 Power BI dashboards and automated 5 recurring reports with VBA and reusable templates, saving 2–3 hours per report
