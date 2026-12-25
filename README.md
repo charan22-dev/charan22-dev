@@ -13,7 +13,7 @@ Found which buyers a store loses at checkout, and that most of the leak closed i
 **BigQuery SQL · dbt · Python · Data Studio** · [Dashboard](https://datastudio.google.com/reporting/4722d74e-02bf-428e-ae82-efe90d63ade2) · [Memo](https://github.com/charan22-dev/checkout-leak/blob/main/memo/checkout_leak_memo.md)
 
 ### [Complaint Radar](https://github.com/charan22-dev/complaint-radar)
-[![Complaint Radar](https://raw.githubusercontent.com/charan22-dev/complaint-radar/main/images/cover.png)](https://github.com/charan22-dev/complaint-radar)
+[![Complaint Radar](https://raw.githubusercontent.com/charan22-dev/complaint-radar/main/images/cover.png?v=2)](https://github.com/charan22-dev/complaint-radar)
 
 AI that sorts credit-card complaints for $0.23 per 1,000 and decides which ones a person must see first.
 **Python · Claude API · LLM evaluation · Streamlit** · [Live app](https://complaint-radar-charan.streamlit.app) · [Business case](https://github.com/charan22-dev/complaint-radar/blob/main/MEMO.md)
